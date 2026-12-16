@@ -1,0 +1,844 @@
+{
+  "data": [
+    {
+      "id": 92892,
+      "name": "GUANE",
+      "province_id": 92876
+    },
+    {
+      "id": 92893,
+      "name": "MANTUA",
+      "province_id": 92876
+    },
+    {
+      "id": 92894,
+      "name": "MINAS DE MATAHAMBRE",
+      "province_id": 92876
+    },
+    {
+      "id": 92895,
+      "name": "VIÑALES",
+      "province_id": 92876
+    },
+    {
+      "id": 92896,
+      "name": "SAN LUIS",
+      "province_id": 92876
+    },
+    {
+      "id": 92897,
+      "name": "SAN JUAN Y MARTÍNEZ",
+      "province_id": 92876
+    },
+    {
+      "id": 92898,
+      "name": "PINAR DEL RÍO",
+      "province_id": 92876
+    },
+    {
+      "id": 92899,
+      "name": "LOS PALACIOS",
+      "province_id": 92876
+    },
+    {
+      "id": 92900,
+      "name": "CONSOLACIÓN DEL SUR",
+      "province_id": 92876
+    },
+    {
+      "id": 92901,
+      "name": "LA PALMA",
+      "province_id": 92876
+    },
+    {
+      "id": 92902,
+      "name": "SANDINO",
+      "province_id": 92876
+    },
+    {
+      "id": 92903,
+      "name": "ALQUÍZAR",
+      "province_id": 92879
+    },
+    {
+      "id": 92904,
+      "name": "ARTEMISA",
+      "province_id": 92879
+    },
+    {
+      "id": 92905,
+      "name": "SAN ANTONIO DE LOS BAÑOS",
+      "province_id": 92879
+    },
+    {
+      "id": 92906,
+      "name": "CAIMITO",
+      "province_id": 92879
+    },
+    {
+      "id": 92907,
+      "name": "MARIEL",
+      "province_id": 92879
+    },
+    {
+      "id": 92908,
+      "name": "SAN CRISTÓBAL",
+      "province_id": 92879
+    },
+    {
+      "id": 92909,
+      "name": "GUANAJAY",
+      "province_id": 92879
+    },
+    {
+      "id": 92910,
+      "name": "BAUTA",
+      "province_id": 92879
+    },
+    {
+      "id": 92911,
+      "name": "CANDELARIA",
+      "province_id": 92879
+    },
+    {
+      "id": 92912,
+      "name": "BAHÍA HONDA",
+      "province_id": 92879
+    },
+    {
+      "id": 92913,
+      "name": "GÜIRA DE MELENA",
+      "province_id": 92879
+    },
+    {
+      "id": 92914,
+      "name": "PLAZA DE LA REVOLUCIÓN",
+      "province_id": 92881
+    },
+    {
+      "id": 92915,
+      "name": "MARIANAO",
+      "province_id": 92881
+    },
+    {
+      "id": 92916,
+      "name": "COTORRO",
+      "province_id": 92881
+    },
+    {
+      "id": 92917,
+      "name": "CERRO",
+      "province_id": 92881
+    },
+    {
+      "id": 92918,
+      "name": "CENTRO HABANA",
+      "province_id": 92881
+    },
+    {
+      "id": 92919,
+      "name": "REGLA",
+      "province_id": 92881
+    },
+    {
+      "id": 92920,
+      "name": "SAN MIGUEL DEL PADRÓN",
+      "province_id": 92881
+    },
+    {
+      "id": 92921,
+      "name": "BOYEROS",
+      "province_id": 92881
+    },
+    {
+      "id": 92922,
+      "name": "LA HABANA VIEJA",
+      "province_id": 92881
+    },
+    {
+      "id": 92923,
+      "name": "ARROYO NARANJO",
+      "province_id": 92881
+    },
+    {
+      "id": 92924,
+      "name": "DIEZ DE OCTUBRE",
+      "province_id": 92881
+    },
+    {
+      "id": 92925,
+      "name": "LA LISA",
+      "province_id": 92881
+    },
+    {
+      "id": 92926,
+      "name": "GUANABACOA",
+      "province_id": 92881
+    },
+    {
+      "id": 92927,
+      "name": "LA HABANA DEL ESTE",
+      "province_id": 92881
+    },
+    {
+      "id": 92928,
+      "name": "PLAYA",
+      "province_id": 92881
+    },
+    {
+      "id": 92929,
+      "name": "JOVELLANOS",
+      "province_id": 92877
+    },
+    {
+      "id": 92930,
+      "name": "JAGÜEY GRANDE",
+      "province_id": 92877
+    },
+    {
+      "id": 92931,
+      "name": "CIÉNAGA DE ZAPATA",
+      "province_id": 92877
+    },
+    {
+      "id": 92932,
+      "name": "CALIMETE",
+      "province_id": 92877
+    },
+    {
+      "id": 92933,
+      "name": "MARTÍ",
+      "province_id": 92877
+    },
+    {
+      "id": 92934,
+      "name": "UNIÓN DE REYES",
+      "province_id": 92877
+    },
+    {
+      "id": 92935,
+      "name": "COLÓN",
+      "province_id": 92877
+    },
+    {
+      "id": 92936,
+      "name": "LOS ARABOS",
+      "province_id": 92877
+    },
+    {
+      "id": 92937,
+      "name": "CÁRDENAS",
+      "province_id": 92877
+    },
+    {
+      "id": 92938,
+      "name": "PEDRO BETANCOURT",
+      "province_id": 92877
+    },
+    {
+      "id": 92939,
+      "name": "MATANZAS",
+      "province_id": 92877
+    },
+    {
+      "id": 92940,
+      "name": "LIMONAR",
+      "province_id": 92877
+    },
+    {
+      "id": 92941,
+      "name": "PERICO",
+      "province_id": 92877
+    },
+    {
+      "id": 92942,
+      "name": "QUEMADO DE GÜINES",
+      "province_id": 92890
+    },
+    {
+      "id": 92943,
+      "name": "PLACETAS",
+      "province_id": 92890
+    },
+    {
+      "id": 92944,
+      "name": "CAMAJUANÍ",
+      "province_id": 92890
+    },
+    {
+      "id": 92945,
+      "name": "REMEDIOS",
+      "province_id": 92890
+    },
+    {
+      "id": 92946,
+      "name": "SANTA CLARA",
+      "province_id": 92890
+    },
+    {
+      "id": 92947,
+      "name": "CORRALILLO",
+      "province_id": 92890
+    },
+    {
+      "id": 92948,
+      "name": "ENCRUCIJADA",
+      "province_id": 92890
+    },
+    {
+      "id": 92949,
+      "name": "SANTO DOMINGO",
+      "province_id": 92890
+    },
+    {
+      "id": 92950,
+      "name": "RANCHUELO",
+      "province_id": 92890
+    },
+    {
+      "id": 92951,
+      "name": "CAIBARIÉN",
+      "province_id": 92890
+    },
+    {
+      "id": 92952,
+      "name": "MANICARAGUA",
+      "province_id": 92890
+    },
+    {
+      "id": 92953,
+      "name": "CIFUENTES",
+      "province_id": 92890
+    },
+    {
+      "id": 92954,
+      "name": "SAGUA LA GRANDE",
+      "province_id": 92890
+    },
+    {
+      "id": 92955,
+      "name": "CIENFUEGOS",
+      "province_id": 92882
+    },
+    {
+      "id": 92956,
+      "name": "AGUADA DE PASAJEROS",
+      "province_id": 92882
+    },
+    {
+      "id": 92957,
+      "name": "ABREUS",
+      "province_id": 92882
+    },
+    {
+      "id": 92958,
+      "name": "LAJAS",
+      "province_id": 92882
+    },
+    {
+      "id": 92959,
+      "name": "RODAS",
+      "province_id": 92882
+    },
+    {
+      "id": 92960,
+      "name": "CRUCES",
+      "province_id": 92882
+    },
+    {
+      "id": 92961,
+      "name": "PALMIRA",
+      "province_id": 92882
+    },
+    {
+      "id": 92962,
+      "name": "CUMANAYAGUA",
+      "province_id": 92882
+    },
+    {
+      "id": 92963,
+      "name": "JATIBONICO",
+      "province_id": 92884
+    },
+    {
+      "id": 92964,
+      "name": "SANCTI SPÍRITUS",
+      "province_id": 92884
+    },
+    {
+      "id": 92965,
+      "name": "CABAIGUÁN",
+      "province_id": 92884
+    },
+    {
+      "id": 92966,
+      "name": "LA SIERPE",
+      "province_id": 92884
+    },
+    {
+      "id": 92967,
+      "name": "YAGUAJAY",
+      "province_id": 92884
+    },
+    {
+      "id": 92968,
+      "name": "FOMENTO",
+      "province_id": 92884
+    },
+    {
+      "id": 92969,
+      "name": "TAGUASCO",
+      "province_id": 92884
+    },
+    {
+      "id": 92970,
+      "name": "TRINIDAD",
+      "province_id": 92884
+    },
+    {
+      "id": 92971,
+      "name": "BOLIVIA",
+      "province_id": 92878
+    },
+    {
+      "id": 92972,
+      "name": "MAJAGUA",
+      "province_id": 92878
+    },
+    {
+      "id": 92973,
+      "name": "MORÓN",
+      "province_id": 92878
+    },
+    {
+      "id": 92974,
+      "name": "FLORENCIA",
+      "province_id": 92878
+    },
+    {
+      "id": 92975,
+      "name": "CIEGO DE ÁVILA",
+      "province_id": 92878
+    },
+    {
+      "id": 92976,
+      "name": "BARAGUÁ",
+      "province_id": 92878
+    },
+    {
+      "id": 92977,
+      "name": "VENEZUELA",
+      "province_id": 92878
+    },
+    {
+      "id": 92978,
+      "name": "CIRO REDONDO",
+      "province_id": 92878
+    },
+    {
+      "id": 92979,
+      "name": "PRIMERO DE ENERO",
+      "province_id": 92878
+    },
+    {
+      "id": 92980,
+      "name": "CHAMBAS",
+      "province_id": 92878
+    },
+    {
+      "id": 92981,
+      "name": "GUAÍMARO",
+      "province_id": 92885
+    },
+    {
+      "id": 92982,
+      "name": "JIMAGUAYÚ",
+      "province_id": 92885
+    },
+    {
+      "id": 92983,
+      "name": "SANTA CRUZ DEL SUR",
+      "province_id": 92885
+    },
+    {
+      "id": 92984,
+      "name": "CAMAGÜEY",
+      "province_id": 92885
+    },
+    {
+      "id": 92985,
+      "name": "CARLOS MANUEL DE CÉSPEDES",
+      "province_id": 92885
+    },
+    {
+      "id": 92986,
+      "name": "ESMERALDA",
+      "province_id": 92885
+    },
+    {
+      "id": 92987,
+      "name": "NAJASA",
+      "province_id": 92885
+    },
+    {
+      "id": 92988,
+      "name": "SIERRA DE CUBITAS",
+      "province_id": 92885
+    },
+    {
+      "id": 92989,
+      "name": "MINAS",
+      "province_id": 92885
+    },
+    {
+      "id": 92990,
+      "name": "NUEVITAS",
+      "province_id": 92885
+    },
+    {
+      "id": 92991,
+      "name": "FLORIDA",
+      "province_id": 92885
+    },
+    {
+      "id": 92992,
+      "name": "VERTIENTES",
+      "province_id": 92885
+    },
+    {
+      "id": 92993,
+      "name": "SIBANICÚ",
+      "province_id": 92885
+    },
+    {
+      "id": 92994,
+      "name": "JESÚS MENÉNDEZ",
+      "province_id": 92880
+    },
+    {
+      "id": 92995,
+      "name": "MANATÍ",
+      "province_id": 92880
+    },
+    {
+      "id": 92996,
+      "name": "COLOMBIA",
+      "province_id": 92880
+    },
+    {
+      "id": 92997,
+      "name": "LAS TUNAS",
+      "province_id": 92880
+    },
+    {
+      "id": 92998,
+      "name": "MAJIBACOA",
+      "province_id": 92880
+    },
+    {
+      "id": 92999,
+      "name": "PUERTO PADRE",
+      "province_id": 92880
+    },
+    {
+      "id": 93000,
+      "name": "JOBABO",
+      "province_id": 92880
+    },
+    {
+      "id": 93001,
+      "name": "AMANCIO",
+      "province_id": 92880
+    },
+    {
+      "id": 93002,
+      "name": "FRANK PAÍS",
+      "province_id": 92883
+    },
+    {
+      "id": 93003,
+      "name": "CACOCUM",
+      "province_id": 92883
+    },
+    {
+      "id": 93004,
+      "name": "RAFAEL FREYRE",
+      "province_id": 92883
+    },
+    {
+      "id": 93005,
+      "name": "BANES",
+      "province_id": 92883
+    },
+    {
+      "id": 93006,
+      "name": "MAYARÍ",
+      "province_id": 92883
+    },
+    {
+      "id": 93007,
+      "name": "MOA",
+      "province_id": 92883
+    },
+    {
+      "id": 93008,
+      "name": "CUETO",
+      "province_id": 92883
+    },
+    {
+      "id": 93009,
+      "name": "HOLGUÍN",
+      "province_id": 92883
+    },
+    {
+      "id": 93010,
+      "name": "GIBARA",
+      "province_id": 92883
+    },
+    {
+      "id": 93011,
+      "name": "SAGUA DE TÁNAMO",
+      "province_id": 92883
+    },
+    {
+      "id": 93012,
+      "name": "CALIXTO GARCÍA",
+      "province_id": 92883
+    },
+    {
+      "id": 93013,
+      "name": "URBANO NORIS",
+      "province_id": 92883
+    },
+    {
+      "id": 93014,
+      "name": "ANTILLA",
+      "province_id": 92883
+    },
+    {
+      "id": 93015,
+      "name": "BÁGUANOS",
+      "province_id": 92883
+    },
+    {
+      "id": 93016,
+      "name": "MANZANILLO",
+      "province_id": 92888
+    },
+    {
+      "id": 93017,
+      "name": "BUEY ARRIBA",
+      "province_id": 92888
+    },
+    {
+      "id": 93018,
+      "name": "CAMPECHUELA",
+      "province_id": 92888
+    },
+    {
+      "id": 93019,
+      "name": "BARTOLOMÉ MASÓ",
+      "province_id": 92888
+    },
+    {
+      "id": 93020,
+      "name": "BAYAMO",
+      "province_id": 92888
+    },
+    {
+      "id": 93021,
+      "name": "MEDIA LUNA",
+      "province_id": 92888
+    },
+    {
+      "id": 93022,
+      "name": "PILÓN",
+      "province_id": 92888
+    },
+    {
+      "id": 93023,
+      "name": "YARA",
+      "province_id": 92888
+    },
+    {
+      "id": 93024,
+      "name": "CAUTO CRISTO",
+      "province_id": 92888
+    },
+    {
+      "id": 93025,
+      "name": "GUISA",
+      "province_id": 92888
+    },
+    {
+      "id": 93026,
+      "name": "RÍO CAUTO",
+      "province_id": 92888
+    },
+    {
+      "id": 93027,
+      "name": "JIGUANÍ",
+      "province_id": 92888
+    },
+    {
+      "id": 93028,
+      "name": "NIQUERO",
+      "province_id": 92888
+    },
+    {
+      "id": 93029,
+      "name": "SAN LUIS",
+      "province_id": 92886
+    },
+    {
+      "id": 93030,
+      "name": "PALMA SORIANO",
+      "province_id": 92886
+    },
+    {
+      "id": 93031,
+      "name": "SEGUNDO FRENTE",
+      "province_id": 92886
+    },
+    {
+      "id": 93032,
+      "name": "TERCER FRENTE",
+      "province_id": 92886
+    },
+    {
+      "id": 93033,
+      "name": "CONTRAMAESTRE",
+      "province_id": 92886
+    },
+    {
+      "id": 93034,
+      "name": "GUAMÁ",
+      "province_id": 92886
+    },
+    {
+      "id": 93035,
+      "name": "SANTIAGO DE CUBA",
+      "province_id": 92886
+    },
+    {
+      "id": 93036,
+      "name": "SONGO - LA MAYA",
+      "province_id": 92886
+    },
+    {
+      "id": 93037,
+      "name": "MELLA",
+      "province_id": 92886
+    },
+    {
+      "id": 93038,
+      "name": "YATERAS",
+      "province_id": 92887
+    },
+    {
+      "id": 93039,
+      "name": "EL SALVADOR",
+      "province_id": 92887
+    },
+    {
+      "id": 93040,
+      "name": "IMÍAS",
+      "province_id": 92887
+    },
+    {
+      "id": 93041,
+      "name": "CAIMANERA",
+      "province_id": 92887
+    },
+    {
+      "id": 93042,
+      "name": "BARACOA",
+      "province_id": 92887
+    },
+    {
+      "id": 93043,
+      "name": "GUANTÁNAMO",
+      "province_id": 92887
+    },
+    {
+      "id": 93044,
+      "name": "SAN ANTONIO DEL SUR",
+      "province_id": 92887
+    },
+    {
+      "id": 93045,
+      "name": "MANUEL TAMES",
+      "province_id": 92887
+    },
+    {
+      "id": 93046,
+      "name": "MAISÍ",
+      "province_id": 92887
+    },
+    {
+      "id": 93047,
+      "name": "NICETO PÉREZ",
+      "province_id": 92887
+    },
+    {
+      "id": 93048,
+      "name": "MUNICIPIO ESPECIAL ISLA DE LA JUVENTUD",
+      "province_id": 92891
+    },
+    {
+      "id": 93049,
+      "name": "JARUCO",
+      "province_id": 92889
+    },
+    {
+      "id": 93050,
+      "name": "QUIVICÁN",
+      "province_id": 92889
+    },
+    {
+      "id": 93051,
+      "name": "SAN JOSÉ DE LAS LAJAS",
+      "province_id": 92889
+    },
+    {
+      "id": 93052,
+      "name": "MADRUGA",
+      "province_id": 92889
+    },
+    {
+      "id": 93053,
+      "name": "GÜINES",
+      "province_id": 92889
+    },
+    {
+      "id": 93054,
+      "name": "SANTA CRUZ DEL NORTE",
+      "province_id": 92889
+    },
+    {
+      "id": 93055,
+      "name": "BATABANÓ",
+      "province_id": 92889
+    },
+    {
+      "id": 93056,
+      "name": "NUEVA PAZ",
+      "province_id": 92889
+    },
+    {
+      "id": 93057,
+      "name": "BEJUCAL",
+      "province_id": 92889
+    },
+    {
+      "id": 93058,
+      "name": "MELENA DEL SUR",
+      "province_id": 92889
+    },
+    {
+      "id": 93059,
+      "name": "SAN NICOLÁS",
+      "province_id": 92889
+    }
+  ]
+}

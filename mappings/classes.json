@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "package": "cu.xetid.ticket",
+    "apk_version": "2.2.0",
+    "version_code": 41,
+    "sha256": "964f3b9817e41cee77bea8a55c6da86971c3674147c2b0e38db008ba3fd31e2b"
+  },
+  "classes": {
+    "cu.xetid.ticket.feature.bookings.model.LocationError": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.LocationError",
+      "role": "Location status",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.BookingRepeatType": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.BookingRepeatType",
+      "role": "Recurrence label",
+      "confidence": "high"
+    }
+  }
+}
