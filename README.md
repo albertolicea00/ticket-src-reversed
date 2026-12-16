@@ -17,6 +17,8 @@ Static analysis of the **Ticket** Android client for bookings, appointments and 
 
 [MainActivity](src/cu/xetid/ticket/MainActivity.java) launches the client. The manifest registers separate location and notification services plus NotifyReceiver. Local geographic data ships in `app/assets/db_resources/` as province and municipality JSON files. The core package includes KRoomDatabase and Retrofit response wrappers.
 
+See the [security analysis](docs/security.md) for Android permissions, configuration and review limits.
+
 ## Target metadata
 
 | Field | Value |
