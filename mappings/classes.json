@@ -160,6 +160,16 @@
       "clean": "cu.xetid.ticket.feature.bookings.model.drive.PickUpPointUi",
       "role": "Pick-up point",
       "confidence": "high"
+    },
+    "cu.xetid.ticket.core.retrofit_network.wrapper.RulesValueWrapperKt": {
+      "clean": "cu.xetid.ticket.core.retrofit_network.wrapper.RulesValueWrapperKt",
+      "role": "Rule JSON parser",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.core.retrofit_network.wrapper.AreaWrapperKt": {
+      "clean": "cu.xetid.ticket.core.retrofit_network.wrapper.AreaWrapperKt",
+      "role": "Area coordinate pairing",
+      "confidence": "high"
     }
   }
 }
