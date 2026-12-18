@@ -7,9 +7,9 @@
 ![Last Update](https://img.shields.io/badge/Last%20Update-December%202026-lightgrey?style=flat-square)
 
 <!-- 50 blocks; each full block = 2% (average of TODO tasks and source reconstruction) --> <!-- do not delete this progress-bar-->
-<span style="white-space: nowrap;"><code>[██████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 37%</code></span>
+<span style="white-space: nowrap;"><code>[█████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 42%</code></span>
 
-**Task-list progress: 5/11 completed (45%); 6 pending. Source reconstruction: 33/108 exact source links (30%).** Tasks have equal weight; overall bar averages task-list progress and exact main-package source links. This is not verified code coverage or a working-app percentage. Run `make progress` or `make inventory` to refresh it from [TODO.md](TODO.md) and `scripts/mapping-stats.sh`.
+**Task-list progress: 5/11 completed (45%); 6 pending. Source reconstruction: 43/108 exact source links (39%).** Tasks have equal weight; overall bar averages task-list progress and exact main-package source links. This is not verified code coverage or a working-app percentage. Run `make progress` or `make inventory` to refresh it from [TODO.md](TODO.md) and `scripts/mapping-stats.sh`.
 
 ## Overview
 

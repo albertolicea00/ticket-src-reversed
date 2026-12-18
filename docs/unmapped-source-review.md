@@ -33,3 +33,7 @@ R8 moved these dependencies out of `cu/` and renamed them. `toString()` recovers
 ## Pending (reconstructable, not yet reviewed)
 
 The ViewModels (`*VM`, `*ViewModel`), `MainActivity`, `MainVM`, `TicketApplication`, `KRoomDatabase`, `ui.TicketAppVM`, and `service.*` (`NotifyReceiver`, `NotifyService`, `LocationService`).
+
+## Recovered models convention (2026-12-17)
+
+App models whose original package R8 erased (no source under `src/`) are reconstructed from smali into `cu.xetid.ticket.recovered`, named from `toString()` evidence where it exists. Each class Javadoc names its obfuscated origin. Their mappings live under the top-level `recovered` key of `mappings/classes.json` (obfuscated name → clean name, confidence, evidence), so they don't affect `classes`-based inventory checks. Low-confidence names: `q6.e` → `ProvinceJson` and `X4.l` → `PaymentMethodKey` (no `toString()`). 17 models recovered, which unblocked the 10 previously blocked sources listed above.

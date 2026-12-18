@@ -10,6 +10,8 @@
 - Reconstructed the AreaWrapperKt and RulesValueWrapperKt facades. Mapped 33 of 108 sources.
 - Checked Parcel write order against smali for BookingQr and the TransportDataAdditional classes.
 - Added docs/unmapped-source-review.md, which covers generated sources (R, KRoomDatabase_Impl), the empty PickUpPointUiKt facade, and 11 sources blocked on obfuscated app models.
+- Recovered 17 obfuscated app models (`Z4.*`, `Y4.*`, `t5.a`, `q6.*`, `k5.*`, `X4.*`) into `cu.xetid.ticket.recovered`, mapped under a new `recovered` key in `mappings/classes.json`; convention documented in `docs/unmapped-source-review.md`.
+- Reconstructed the 10 sources they blocked: `ProductWrapperModel`, `TransportUiState`, `TransportDataAdditionalKt`, `drive/{CreateDriveUi,CreateDriveEvent,DriveWrapper}`, `ProvinceJsonWrapper`, `MunicipalityJsonWrapper`, `NotificationsWrapperKt`, `PaymentWrapperKt` (43/108 source links).
 
 ## 2026-12-16 — Ticket - v2.2.0.apk — SHA-256: `964f3b9817e41cee77bea8a55c6da86971c3674147c2b0e38db008ba3fd31e2b`
 
