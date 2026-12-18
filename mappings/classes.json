@@ -100,6 +100,66 @@
       "clean": "cu.xetid.ticket.core.ui.data.model.PaymentArgs",
       "role": "Payment navigation args",
       "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.BookingQr": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.BookingQr",
+      "role": "Booking QR payload",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.BookingDetailsHeader": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.BookingDetailsHeader",
+      "role": "Booking details header",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.BookingDetailsMedium": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.BookingDetailsMedium",
+      "role": "Booking details summary",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.TransportDataAdditional": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.TransportDataAdditional",
+      "role": "Transport point data",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.TransportDataAdditionalAdvanced": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.TransportDataAdditionalAdvanced",
+      "role": "Transport package details",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.TransportDataAdditionalBeneficiary": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.TransportDataAdditionalBeneficiary",
+      "role": "Transport beneficiary",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.TransportDataAdditionalList": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.TransportDataAdditionalList",
+      "role": "Transport point list",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.CreateProductUi": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.CreateProductUi",
+      "role": "Create product dialog state",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.BookingRepeatConfigUiState": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.BookingRepeatConfigUiState",
+      "role": "Recurrence UI state",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.CreateProductEvent": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.CreateProductEvent",
+      "role": "Create product events",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.drive.DrivePoints": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.drive.DrivePoints",
+      "role": "Drive route points",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.drive.PickUpPointUi": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.drive.PickUpPointUi",
+      "role": "Pick-up point",
+      "confidence": "high"
     }
   }
 }
