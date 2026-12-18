@@ -15,6 +15,91 @@
       "clean": "cu.xetid.ticket.feature.bookings.model.BookingRepeatType",
       "role": "Recurrence label",
       "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.TransportDataAdditionalPurpose": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.TransportDataAdditionalPurpose",
+      "role": "Transport point purpose",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.BookingRepeatRule": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.BookingRepeatRule",
+      "role": "Recurrence rule",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.DaysOfWeek": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.DaysOfWeek",
+      "role": "Weekday label",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.ForIntervals": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.ForIntervals",
+      "role": "Recurrence interval",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.LocationUiState": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.LocationUiState",
+      "role": "Location UI state",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.drive.DeliveryPointUi": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.drive.DeliveryPointUi",
+      "role": "Delivery point",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.BeneficiaryDTO": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.BeneficiaryDTO",
+      "role": "Booking beneficiary",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.core.retrofit_network.dto.response.common.wrappers.InfoDTO": {
+      "clean": "cu.xetid.ticket.core.retrofit_network.dto.response.common.wrappers.InfoDTO",
+      "role": "API status info",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.core.retrofit_network.dto.response.common.wrappers.InfoWrapperDTO": {
+      "clean": "cu.xetid.ticket.core.retrofit_network.dto.response.common.wrappers.InfoWrapperDTO",
+      "role": "Info response",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.core.retrofit_network.dto.response.common.wrappers.MetaDTO": {
+      "clean": "cu.xetid.ticket.core.retrofit_network.dto.response.common.wrappers.MetaDTO",
+      "role": "Paging metadata",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.core.retrofit_network.dto.response.common.wrappers.ModelWrapperResponse": {
+      "clean": "cu.xetid.ticket.core.retrofit_network.dto.response.common.wrappers.ModelWrapperResponse",
+      "role": "Single-item response",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.core.retrofit_network.dto.response.common.wrappers.ModelInfoWrapperResponse": {
+      "clean": "cu.xetid.ticket.core.retrofit_network.dto.response.common.wrappers.ModelInfoWrapperResponse",
+      "role": "Item and info response",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.core.retrofit_network.dto.response.common.wrappers.ListWrapperResponse": {
+      "clean": "cu.xetid.ticket.core.retrofit_network.dto.response.common.wrappers.ListWrapperResponse",
+      "role": "List response",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.core.retrofit_network.dto.response.common.wrappers.PagingWrapperResponse": {
+      "clean": "cu.xetid.ticket.core.retrofit_network.dto.response.common.wrappers.PagingWrapperResponse",
+      "role": "Paged response",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.core.retrofit_network.wrapper.RulesValueDTO": {
+      "clean": "cu.xetid.ticket.core.retrofit_network.wrapper.RulesValueDTO",
+      "role": "Recurrence rule values",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.core.ui.data.model.LinkArgs": {
+      "clean": "cu.xetid.ticket.core.ui.data.model.LinkArgs",
+      "role": "Payment link",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.core.ui.data.model.PaymentArgs": {
+      "clean": "cu.xetid.ticket.core.ui.data.model.PaymentArgs",
+      "role": "Payment navigation args",
+      "confidence": "high"
     }
   }
 }
