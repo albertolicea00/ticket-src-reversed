@@ -170,6 +170,160 @@
       "clean": "cu.xetid.ticket.core.retrofit_network.wrapper.AreaWrapperKt",
       "role": "Area coordinate pairing",
       "confidence": "high"
+    },
+    "cu.xetid.ticket.core.retrofit_network.wrapper.NotificationsWrapperKt": {
+      "clean": "cu.xetid.ticket.core.retrofit_network.wrapper.NotificationsWrapperKt",
+      "role": "Booking/transport model or JSON wrapper reconstructed after its obfuscated dependencies were recovered",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.core.retrofit_network.wrapper.PaymentWrapperKt": {
+      "clean": "cu.xetid.ticket.core.retrofit_network.wrapper.PaymentWrapperKt",
+      "role": "Booking/transport model or JSON wrapper reconstructed after its obfuscated dependencies were recovered",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.data.wrapper.MunicipalityJsonWrapper": {
+      "clean": "cu.xetid.ticket.data.wrapper.MunicipalityJsonWrapper",
+      "role": "Booking/transport model or JSON wrapper reconstructed after its obfuscated dependencies were recovered",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.data.wrapper.ProvinceJsonWrapper": {
+      "clean": "cu.xetid.ticket.data.wrapper.ProvinceJsonWrapper",
+      "role": "Booking/transport model or JSON wrapper reconstructed after its obfuscated dependencies were recovered",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.ProductWrapperModel": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.ProductWrapperModel",
+      "role": "Booking/transport model or JSON wrapper reconstructed after its obfuscated dependencies were recovered",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.TransportDataAdditionalKt": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.TransportDataAdditionalKt",
+      "role": "Booking/transport model or JSON wrapper reconstructed after its obfuscated dependencies were recovered",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.TransportUiState": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.TransportUiState",
+      "role": "Booking/transport model or JSON wrapper reconstructed after its obfuscated dependencies were recovered",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.drive.CreateDriveEvent": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.drive.CreateDriveEvent",
+      "role": "Booking/transport model or JSON wrapper reconstructed after its obfuscated dependencies were recovered",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.drive.CreateDriveUi": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.drive.CreateDriveUi",
+      "role": "Booking/transport model or JSON wrapper reconstructed after its obfuscated dependencies were recovered",
+      "confidence": "high"
+    },
+    "cu.xetid.ticket.feature.bookings.model.drive.DriveWrapper": {
+      "clean": "cu.xetid.ticket.feature.bookings.model.drive.DriveWrapper",
+      "role": "Booking/transport model or JSON wrapper reconstructed after its obfuscated dependencies were recovered",
+      "confidence": "high"
+    }
+  },
+  "recovered": {
+    "t5.a": {
+      "clean": "cu.xetid.ticket.recovered.Beneficiary",
+      "role": "App model whose original package R8 erased; recovered from smali",
+      "confidence": "high",
+      "evidence": "smali; name from toString()"
+    },
+    "Y4.h": {
+      "clean": "cu.xetid.ticket.recovered.DeliveryAssociatedBeneficiary",
+      "role": "App model whose original package R8 erased; recovered from smali",
+      "confidence": "high",
+      "evidence": "smali; name from toString()"
+    },
+    "Y4.i": {
+      "clean": "cu.xetid.ticket.recovered.DeliveryPoint",
+      "role": "App model whose original package R8 erased; recovered from smali",
+      "confidence": "high",
+      "evidence": "smali; name from toString()"
+    },
+    "Y4.j": {
+      "clean": "cu.xetid.ticket.recovered.DeliveryPointAdvanced",
+      "role": "App model whose original package R8 erased; recovered from smali",
+      "confidence": "high",
+      "evidence": "smali; name from toString()"
+    },
+    "Z4.a": {
+      "clean": "cu.xetid.ticket.recovered.Measure",
+      "role": "App model whose original package R8 erased; recovered from smali",
+      "confidence": "high",
+      "evidence": "smali; name from toString()"
+    },
+    "X4.j": {
+      "clean": "cu.xetid.ticket.recovered.Meta",
+      "role": "App model whose original package R8 erased; recovered from smali",
+      "confidence": "high",
+      "evidence": "smali; name from toString()"
+    },
+    "q6.b": {
+      "clean": "cu.xetid.ticket.recovered.MunicipalityJson",
+      "role": "App model whose original package R8 erased; recovered from smali",
+      "confidence": "high",
+      "evidence": "smali; name from toString()"
+    },
+    "k5.a": {
+      "clean": "cu.xetid.ticket.recovered.NotificationIdsWrapperModel",
+      "role": "App model whose original package R8 erased; recovered from smali",
+      "confidence": "high",
+      "evidence": "smali; name from toString()"
+    },
+    "k5.b": {
+      "clean": "cu.xetid.ticket.recovered.NotificationItem",
+      "role": "App model whose original package R8 erased; recovered from smali",
+      "confidence": "high",
+      "evidence": "smali; name from toString()"
+    },
+    "k5.c": {
+      "clean": "cu.xetid.ticket.recovered.NotificationMessageModel",
+      "role": "App model whose original package R8 erased; recovered from smali",
+      "confidence": "high",
+      "evidence": "smali; name from toString()"
+    },
+    "k5.d": {
+      "clean": "cu.xetid.ticket.recovered.NotificationModel",
+      "role": "App model whose original package R8 erased; recovered from smali",
+      "confidence": "high",
+      "evidence": "smali; name from toString()"
+    },
+    "k5.e": {
+      "clean": "cu.xetid.ticket.recovered.NotificationStatus",
+      "role": "App model whose original package R8 erased; recovered from smali",
+      "confidence": "high",
+      "evidence": "smali; name from toString()"
+    },
+    "X4.l": {
+      "clean": "cu.xetid.ticket.recovered.PaymentMethodKey",
+      "role": "App model whose original package R8 erased; recovered from smali",
+      "confidence": "low",
+      "evidence": "smali; named from PaymentWrapperKt.toPaymentMethodKey"
+    },
+    "Z4.b": {
+      "clean": "cu.xetid.ticket.recovered.ProductRequest",
+      "role": "App model whose original package R8 erased; recovered from smali",
+      "confidence": "high",
+      "evidence": "smali; name from toString()"
+    },
+    "q6.e": {
+      "clean": "cu.xetid.ticket.recovered.ProvinceJson",
+      "role": "App model whose original package R8 erased; recovered from smali",
+      "confidence": "low",
+      "evidence": "smali; no toString(), named by analogy with ProvinceJsonWrapper"
+    },
+    "Y4.u": {
+      "clean": "cu.xetid.ticket.recovered.TransportConduceData",
+      "role": "App model whose original package R8 erased; recovered from smali",
+      "confidence": "high",
+      "evidence": "smali; name from toString()"
+    },
+    "Y4.D": {
+      "clean": "cu.xetid.ticket.recovered.TransportProductConduce",
+      "role": "App model whose original package R8 erased; recovered from smali",
+      "confidence": "high",
+      "evidence": "smali; name from toString()"
     }
   }
 }
